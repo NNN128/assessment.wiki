@@ -3,3 +3,4 @@
 
 ### 制約事項
 Chrome でしか動作しません。
+![](https://cdn.fccc.info/Ya3d/soroban/588ae7f4c17527dfbcd6d11a32b451a3/soroban-lesson-482525838/328e5044.png)
